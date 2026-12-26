@@ -1,0 +1,8 @@
+[
+  {"tenant":"north","doc_id":"LOAN","version":1,"audience":"public","active":false,"text":"Standard books are due in 14 days."},
+  {"tenant":"north","doc_id":"LOAN","version":2,"audience":"public","active":true,"text":"Standard books are due in 21 days. One renewal is allowed unless the book is on hold."},
+  {"tenant":"north","doc_id":"HOURS","version":1,"audience":"public","active":true,"text":"The North desk opens at 09:00 on weekdays."},
+  {"tenant":"north","doc_id":"DEVICE","version":1,"audience":"public","active":true,"text":"Loan laptops are due in 3 days."},
+  {"tenant":"north","doc_id":"STAFF","version":1,"audience":"staff","active":true,"text":"Route damaged items to desk S4."},
+  {"tenant":"south","doc_id":"LOAN","version":1,"audience":"public","active":true,"text":"Standard books are due in 7 days."}
+]

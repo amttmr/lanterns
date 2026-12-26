@@ -1,0 +1,81 @@
+id,question,label,gid
+q001,When are standard books due?,loans,g01
+q002,How long may I keep a regular book?,loans,g01
+q003,Can I renew my book?,loans,g02
+q004,Is a book loan eligible for an extension?,loans,g02
+q005,How many book renewals are allowed?,loans,g03
+q006,Can I extend my book loan twice?,loans,g03
+q007,Can I renew a book that is on hold?,loans,g04
+q008,Someone reserved my book. Can I extend the loan?,loans,g04
+q009,How many books can I borrow together?,loans,g05
+q010,Is there a limit on simultaneous book loans?,loans,g05
+q011,Where should I return borrowed books?,loans,g06
+q012,Is there a drop box for book returns?,loans,g06
+q013,Can I place a hold on a book?,loans,g07
+q014,How do I reserve a checked out book?,loans,g07
+q015,Are reference books available to borrow?,loans,g08
+q016,May I take a reference volume home?,loans,g08
+q017,How can I check my book due date?,loans,g09
+q018,Where can I see the return date for my book?,loans,g09
+q019,Can I borrow an electronic book?,loans,g10
+q020,Do you lend digital books?,loans,g10
+q021,When does the North desk open on weekdays?,hours,g11
+q022,What time does weekday desk service begin at North?,hours,g11
+q023,What time does the desk close?,hours,g12
+q024,When does desk service end for the day?,hours,g12
+q025,Is the library open on Saturday?,hours,g13
+q026,What are the Saturday library hours?,hours,g13
+q027,Can I visit the desk on Sunday?,hours,g14
+q028,Is the desk open on Sundays?,hours,g14
+q029,What are the holiday opening hours?,hours,g15
+q030,Do you close on holidays?,hours,g15
+q031,Does the desk stay open during lunch?,hours,g16
+q032,Is there a midday break in desk service?,hours,g16
+q033,What time can I enter the reading room?,hours,g17
+q034,When do the reading rooms open?,hours,g17
+q035,Do hours change during exam week?,hours,g18
+q036,Is the library open later during exams?,hours,g18
+q037,What are the summer opening times?,hours,g19
+q038,Do library hours change over the summer?,hours,g19
+q039,When is the library closed for maintenance?,hours,g20
+q040,Are any maintenance closures planned?,hours,g20
+q041,When is my loan laptop due?,devices,g21
+q042,How long can I keep a borrowed laptop?,devices,g21
+q043,Can I renew my laptop loan?,devices,g22
+q044,May I extend the return date for a laptop?,devices,g22
+q045,How do I reserve a laptop?,devices,g23
+q046,Can I book a laptop in advance?,devices,g23
+q047,Is a charger included with the loan laptop?,devices,g24
+q048,Do borrowed laptops come with power adapters?,devices,g24
+q049,Can I borrow a tablet?,devices,g25
+q050,Do you lend tablets?,devices,g25
+q051,What if my loan laptop will not start?,devices,g26
+q052,My borrowed laptop fails to boot. Who can help?,devices,g26
+q053,Can I install software on a loan laptop?,devices,g27
+q054,Are new applications allowed on borrowed laptops?,devices,g27
+q055,Do you have headphones to lend?,devices,g28
+q056,May I borrow a headset?,devices,g28
+q057,Where can I return my laptop?,devices,g29
+q058,Which desk takes back borrowed laptops?,devices,g29
+q059,Can I borrow a projector?,devices,g30
+q060,Are projectors available on loan?,devices,g30
+q061,What is the late fee?,other,g31
+q062,How much is the overdue fine?,other,g31
+q063,How do I get a library card?,other,g32
+q064,Can I apply for a new membership card?,other,g32
+q065,Where is the nearest bus stop?,other,g33
+q066,Which bus stop is closest to the library?,other,g33
+q067,May I bring a coffee inside?,other,g34
+q068,Are drinks allowed in the building?,other,g34
+q069,How do I reserve a study room?,other,g35
+q070,Can I book a room for group study?,other,g35
+q071,Where is the lost property office?,other,g36
+q072,How do I find an umbrella I left behind?,other,g36
+q073,Is parking available near the library?,other,g37
+q074,Where can visitors park their cars?,other,g37
+q075,Where is the quiet zone?,other,g38
+q076,Which floor is for silent study?,other,g38
+q077,How do I volunteer at the library?,other,g39
+q078,Can I sign up to help as a volunteer?,other,g39
+q079,Are there any upcoming author events?,other,g40
+q080,Which writers are visiting the library soon?,other,g40

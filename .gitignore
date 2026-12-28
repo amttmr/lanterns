@@ -2,3 +2,4 @@
 .venv
 /Lantern-AI-ML-Course.zip
 .idea
+__pycache__/

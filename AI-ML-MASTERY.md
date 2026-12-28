@@ -66,6 +66,8 @@ When a chapter is too large for the context, search for exact headings and read 
 
 ### Portable learning log
 
+**Daily revision notes.** After marking a day complete, update [the Word revision guide](Lantern-Revision-Notes.docx) in the project root. Keep one section per completed day, starting on a new page. Follow the existing format with short definitions, a tested example and its output, a practice takeaway, a common mistake and fix, and a quick question with its answer. Preserve earlier notes and learner edits. Check for an existing day heading before adding a section and verify the saved document.
+
 Start `LEARNING_LOG.md` in the project root. Append an entry at every attempt. A checked experiment and a verified integration are separate milestones. Use `learning`, `experiment passed`, `project pending`, `needs review` or `complete`. Mark a day complete only after its project checks and the learner's explanation. Keep a separate list of outstanding dependencies if studying out of order.
 
 ```md
